@@ -1,0 +1,52 @@
+/* client/src/index.css */
+
+/* Make sizing predictable */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Root font defaults */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Basic page setup */
+body {
+  margin: 0;
+  background: #f9fafb; /* light gray background */
+}
+
+/* Remove default margin around headings, lists, etc. */
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* Links (just in case we use any) */
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons (fallback if inline styles not applied) */
+button {
+  font-family: inherit;
+}
